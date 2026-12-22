@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shivam Hippalgave, resume</title>
+  <meta name="description" content="The resume of Shivam Hippalgave: computer engineering, full stack development and competitive programming.">
+  <meta name="theme-color" content="#e9e9e7">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+  <link rel="canonical" href="https://shivam.app/resume">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://shivam.app/resume">
+  <meta property="og:title" content="Shivam Hippalgave, resume">
+  <meta property="og:image" content="https://shivam.app/og.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { background: #e9e9e7; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+
+    /* --read is the page width: tall enough screens get the whole page, others a readable width (scripts/resume.mjs) */
+    nav { display: flex; justify-content: space-between; width: min(100%, var(--read)); margin: auto; font: 500 .9375rem/44px system-ui, sans-serif; }
+    nav a { color: #2c2c2a; padding: 0 12px; text-decoration: none; }
+    nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
+    :focus-visible { outline: 2px solid #005ab4; outline-offset: -2px; }
+
+    .sheet { position: relative; width: min(100%, var(--read)); margin: 0 auto 12px; background: #fff; overflow: hidden; container-type: inline-size; forced-color-adjust: none; }
+    .sheet svg { display: block; width: 100%; height: 100%; }
+
+    /* the real text, invisible, exactly over the drawn text */
+    .text { position: absolute; inset: 0; color: transparent; font-family: 'Times New Roman', Times, serif; line-height: 1.3; mix-blend-mode: multiply; }
+    .text :is(h1, h2) { font: inherit; }
+    .text ul { list-style: none; }
+    .text :is(span, a) { position: absolute; white-space: nowrap; text-align: justify; text-align-last: justify; }
+    .text a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: #005ab433; }
+    .text b { letter-spacing: .1em; }
+    @media (pointer: coarse) { .text a::after { content: ''; position: absolute; inset: var(--grow); } }
+    @media (hover: hover) { .text a:hover { background: #005ab414; } }
+    .text ::selection { background: #a9ccf2; color: transparent; }
+
+    @media print {
+      html { background: none; }
+      nav { display: none; }
+      .sheet { break-after: page; break-inside: avoid; }
+      .sheet:last-child { break-after: auto; }
+      .text { mix-blend-mode: normal; }
+    }
+  </style>
+  <!--resume:css-->
+</head>
+<body>
+  <nav aria-label="page"><a href="/">shivam.app</a><a href="/RESUME_SHIVAM_HIPPALGAVE.pdf" download>download pdf</a></nav>
+  <main>
+<!--resume:pages-->
+  </main>
+</body>
+</html>
