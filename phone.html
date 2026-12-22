@@ -1,0 +1,3 @@
+<!doctype html><meta charset="utf-8"><title>phone frame (dev only)</title>
+<style>body{margin:0;background:#777;display:flex;gap:16px;justify-content:center;align-items:start}iframe{border:0;background:#000;flex:none}</style>
+<body><script>const q=new URLSearchParams(location.search);for(const t of (q.get('t')||'0').split(',')){const f=document.createElement('iframe');f.width=q.get('w')||390;f.height=q.get('h')||780;f.src='/?debug&tier='+(q.get('tier')||1)+'&t='+t;document.body.append(f)}</script>

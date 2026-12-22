@@ -1,84 +1,223 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <link rel="icon" href="/favicon.png" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shivam Hippalgave</title>
+  <meta name="description" content="1,794 submissions, judged in 8 tests. A scroll film by Shivam Hippalgave. Every object in it is a real Codeforces submission.">
+  <meta name="theme-color" content="#3a0204">
+  <link rel="canonical" href="https://shivam.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shivam.app/">
+  <meta property="og:title" content="Shivam Hippalgave">
+  <meta property="og:description" content="1,794 submissions, judged in 8 tests.">
+  <meta property="og:image" content="https://shivam.app/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The word accepted, built from 994 slabs, in green fog.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/node_modules/@fontsource-variable/anybody/files/anybody-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Shivam Hippalgave","url":"https://shivam.app/","jobTitle":"SDE Intern","worksFor":{"@type":"Organization","name":"Capillary Technologies"},"alumniOf":{"@type":"CollegeOrUniversity","name":"MIT Academy of Engineering, Pune"},"sameAs":["https://github.com/KingShivamX","https://www.linkedin.com/in/shivamhippalgave/","https://www.instagram.com/sivazx/","https://x.com/KingShivamX","https://www.youtube.com/@KingShivamX","https://codeforces.com/profile/kingshivam","https://leetcode.com/u/shivamhippalgave/","https://www.codechef.com/users/kingshivam","https://atcoder.jp/users/kingshivam"]}
+  </script>
+  <script>
+    (function (c) {
+      c.add('js');
+      if (!('WebGL2RenderingContext' in window)) return;
+      c.add('film');
+      setTimeout(function () { if (!c.contains('ready')) c.remove('film'); }, 9000); // script never arrived: show the text version
+    })(document.documentElement.classList);
+  </script>
+</head>
+<body>
+  <a class="skip" href="#credits">skip the film</a>
 
-        <!-- Preload critical resources -->
-        <link
-            rel="preload"
-            href="/background.mp4"
-            as="video"
-            type="video/mp4"
-        />
-        <link rel="preload" href="/pointer.png" as="image" />
+  <div class="stage" aria-hidden="true"><canvas id="film-canvas"></canvas></div>
 
-        <title>Shivam | Portfolio</title>
+  <header class="hud">
+    <a class="handle" href="#title">kingshivam</a>
+    <p class="status" id="status"><span class="dot" aria-hidden="true"></span><span class="say"><span id="status-text">in queue</span><span id="status-test"></span></span></p>
+    <div class="controls">
+      <a class="cv" href="/resume">resume</a>
+      <button type="button" id="sound" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.500h3.500L11 4v12l-4.500-3.500H3z"/><path class="wave" d="M13.500 7a4 4 0 0 1 0 6M15.700 4.800a7 7 0 0 1 0 10.400"/><path class="mute" d="m14 8 4 4m0-4-4 4"/></svg><span>sound off</span></button>
+      <button type="button" id="pause" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="bars" d="M5.500 4h3v12h-3zM11.500 4h3v12h-3z"/><path class="tri" d="m6 4 10 6-10 6z"/></svg><span>pause</span></button>
+    </div>
+  </header>
 
-        <!-- Enhanced SEO Meta Tags -->
-        <meta
-            name="description"
-            content="Portfolio of Shivam Hippalgave - B.Tech CSE Student at MIT Academy of Engineering, Pune. Full-stack developer passionate about competitive programming and modern web technologies."
-        />
-        <meta
-            name="keywords"
-            content="Shivam Hippalgave, web developer, full-stack developer, competitive programming, React.js, Node.js, MIT Academy of Engineering, CodeForces, CodeChef, LeetCode, AtCoder"
-        />
-        <meta name="author" content="Shivam Hippalgave" />
-        <meta name="robots" content="index, follow" />
+  <nav class="tests" aria-label="Tests">
+    <ol>
+      <li><a href="#test-1" aria-label="test 1, 2022">1</a></li>
+      <li><a href="#test-2" aria-label="test 2, the start">2</a></li>
+      <li><a href="#test-3" aria-label="test 3, first year">3</a></li>
+      <li><a href="#test-4" aria-label="test 4, competitive programming">4</a></li>
+      <li><a href="#test-5" aria-label="test 5, icpc prelims">5</a></li>
+      <li><a href="#test-6" aria-label="test 6, nerdsoncall">6</a></li>
+      <li><a href="#test-7" aria-label="test 7, one message">7</a></li>
+      <li><a href="#test-8" aria-label="test 8, accepted">8</a></li>
+      <li><a href="#credits" class="end">credits</a></li>
+    </ol>
+  </nav>
 
-        <!-- Enhanced Open Graph / Social Media Meta Tags -->
-        <meta
-            property="og:title"
-            content="Shivam | Portfolio - Full Stack Developer"
-        />
-        <meta
-            property="og:description"
-            content="Explore the portfolio of Shivam Hippalgave - B.Tech CSE student and passionate full-stack developer specializing in modern web technologies."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.shivam.app/" />
-        <meta
-            property="og:image"
-            content="https://www.shivam.app/og-image.jpg"
-        />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
+  <main id="film">
+    <section class="shot" style="--len:130" data-status="in queue">
+      <span class="mark" id="title"></span>
+      <div class="cue title" data-from="-1" data-to="0.46" data-on>
+        <h1>Shivam Hippalgave</h1>
+        <p class="detail">1,794 submissions, judged in 8 tests.</p>
+      </div>
+    </section>
 
-        <!-- Enhanced Twitter Card Meta Tags -->
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-            name="twitter:title"
-            content="Shivam | Portfolio - Full Stack Developer"
-        />
-        <meta
-            name="twitter:description"
-            content="Explore the portfolio of Shivam Hippalgave - B.Tech CSE student and passionate full-stack developer."
-        />
-        <meta
-            name="twitter:image"
-            content="https://www.shivam.app/og-image.jpg"
-        />
+    <section class="shot" style="--len:190" data-status="compilation error on test 1" data-bad>
+      <span class="mark" id="test-1" style="--at:.2"></span>
+      <div class="cue" data-from="0.1" data-to="0.7">
+        <h2>2022. wanted to be a minecraft youtuber.</h2>
+        <p class="detail">never written a line of code.</p>
+      </div>
+    </section>
 
-        <!-- Performance hints -->
-        <link rel="dns-prefetch" href="//fonts.googleapis.com" />
-        <link
-            rel="preconnect"
-            href="https://fonts.googleapis.com"
-            crossorigin
-        />
+    <section class="shot" style="--len:160" data-status="wrong answer on test 2" data-bad>
+      <span class="mark" id="test-2" style="--at:.24"></span>
+      <div class="cue" data-from="0.2" data-to="0.78"><h2>the start was bad.</h2></div>
+    </section>
 
-        <!-- Canonical URL -->
-        <link rel="canonical" href="https://www.shivam.app/" />
+    <section class="shot" style="--len:190" data-status="partially correct on test 3" data-bad>
+      <span class="mark" id="test-3" style="--at:.32"></span>
+      <div class="cue" data-from="0.18" data-to="0.76">
+        <h2>first year. two hackathons. <span class="keep">self-taught</span> web dev.</h2>
+        <p class="detail">1st at one. 2nd at the other.</p>
+      </div>
+    </section>
 
-        <!-- Theme color for mobile browsers -->
-        <meta name="theme-color" content="#1a1a2e" />
+    <section class="shot" style="--len:430" data-status="running on test 4">
+      <span class="mark" id="test-4" style="--at:.16"></span>
+      <div class="cue" data-from="0.12" data-to="0.36"><h2>third sem. started competitive programming.</h2></div>
+      <div class="cue" data-from="0.4" data-to="0.62"><h2 class="as-line">friends grinding next to me.</h2></div>
+      <div class="cue" data-from="0.68" data-to="0.93"><h2 class="as-line">slowly.</h2></div>
+      <p class="rating" data-from="0.15" data-to="0.93"><span id="rating">402</span><span class="contest" id="contest">Codeforces Round 981</span></p>
+    </section>
 
-        <link rel="stylesheet" href="/custom-cursor.css" />
-    </head>
-    <body>
-        <div id="root"></div>
-        <script type="module" src="/src/main.jsx"></script>
-    </body>
+    <section class="shot" style="--len:330" data-status="time limit exceeded on test 5" data-bad>
+      <span class="mark" id="test-5" style="--at:.24"></span>
+      <div class="cue" data-from="0.18" data-to="0.485"><h2>icpc prelims.</h2></div>
+      <div class="cue dark" data-from="0.5" data-to="0.74"><h2 class="as-line">power cut.</h2></div>
+      <p class="clock" data-from="0.52" data-to="0.74"><span aria-hidden="true">−</span><span id="clock">20:00</span></p>
+      <div class="cue" data-from="0.755" data-to="0.93"><h2 class="as-line">20 minutes gone.</h2></div>
+    </section>
+
+    <section class="shot" style="--len:210" data-status="passed test 6">
+      <span class="mark" id="test-6" style="--at:.28"></span>
+      <div class="cue" data-from="0.2" data-to="0.5"><h2>nerdsoncall. built with 2 friends.</h2></div>
+      <div class="cue" data-from="0.54" data-to="0.84"><h2 class="as-line">it got me the internship.</h2></div>
+    </section>
+
+    <section class="shot" style="--len:230" data-status="passed test 7">
+      <span class="mark" id="test-7" style="--at:.26"></span>
+      <div class="cue" data-from="0.18" data-to="0.52"><h2>at the office. one message.</h2></div>
+      <div class="cue" data-from="0.58" data-to="0.9">
+        <h2 class="as-line">regionals.</h2>
+        <p class="detail">icpc 2026. amritapuri and chennai.</p>
+      </div>
+    </section>
+
+    <section class="shot" style="--len:380" data-status="accepted" data-good>
+      <span class="mark" id="test-8" style="--at:.56"></span>
+      <div class="cue final" data-from="0.54" data-to="1.2"><h2><span class="sr">accepted. </span>994 accepted. 800 not.</h2></div>
+    </section>
+
+    <section class="credits" id="credits" tabindex="-1" aria-labelledby="credits-title">
+      <h2 id="credits-title">credits</h2>
+      <dl class="roll">
+        <div><dt>written by</dt><dd>Shivam Hippalgave</dd></div>
+        <div><dt>built from</dt><dd>1,794 Codeforces submissions<span>every slab is one of them. at the start and the end, point at or tap a slab to read it.</span></dd></div>
+        <div><dt>now</dt><dd>SDE intern, Capillary Technologies<span>building ai agents. bengaluru, since september 2026.</span></dd></div>
+        <div><dt>studying</dt><dd>Computer engineering, MIT Academy of Engineering, Pune<span>2023 to 2027.</span></dd></div>
+        <div><dt>ratings</dt><dd><a href="https://codeforces.com/profile/kingshivam">Codeforces 1450, specialist</a><br><a href="https://leetcode.com/u/shivamhippalgave/">LeetCode 1855, knight</a><br><a href="https://www.codechef.com/users/kingshivam">CodeChef 1736 at best, 3 star</a><br><a href="https://atcoder.jp/users/kingshivam">AtCoder 811</a></dd></div>
+      </dl>
+
+      <figure class="ledger">
+        <canvas id="ledger" role="img" aria-label="All 1,794 submissions in order, one square each. 994 are filled: accepted. 800 are hollow: not."></canvas>
+        <figcaption>all of them, in order. filled is accepted, hollow is not.</figcaption>
+      </figure>
+
+      <h3>also made</h3>
+      <div class="works">
+        <details name="works">
+          <summary><span class="name">NerdsOnCall</span><span class="what">live doubt solving, student to tutor</span></summary>
+          <div class="case">
+            <p>One to one video over WebRTC, a whiteboard both sides draw on, screen sharing, and paid plans. Signalling runs on plain WebSockets, written by hand, next to a Spring Boot api with 14 controllers and scheduled jobs for sessions and subscriptions.</p>
+            <p>The Java backend was run on a rented server behind Nginx, with its own Postgres. Built with 2 friends, presented tens of times in college, and the project that got me the internship.</p>
+            <p class="stack">Java 17, Spring Boot, PostgreSQL, Next.js, WebRTC, WebSockets, Razorpay</p>
+            <p class="go"><a href="https://nerds-on-call.vercel.app">open it</a> <a href="https://github.com/KingShivamX/NerdsOnCall">read the code</a></p>
+          </div>
+        </details>
+        <details name="works">
+          <summary><span class="name">Origami-CF</span><span class="what">practice contests for codeforces</span></summary>
+          <div class="case">
+            <p>Pick four problems by rating and tag, start the clock, and it tracks your submissions live, predicts your performance, and queues whatever you failed for later. Four versions of the rating model so far.</p>
+            <p>Extended from <a href="https://github.com/C0ldSmi1e/Training-Tracker">Training-Tracker</a> by C0ldSmi1e.</p>
+            <p class="stack">Next.js, React, MongoDB, Codeforces API</p>
+            <p class="go"><a href="https://origami-cf.vercel.app">open it</a> <a href="https://github.com/KingShivamX/Origami-CF">read the code</a></p>
+          </div>
+        </details>
+        <details name="works">
+          <summary><span class="name">BugTeasers</span><span class="what">a judge for classrooms</span></summary>
+          <div class="case">
+            <p>Teachers set the problems, students solve them in the browser, and every submission runs in a sandbox against hidden tests. Stuck students get up to three hints from ai, never the code. When an assignment closes, a worker compares all the submissions and flags copying.</p>
+            <p>Built by a team of 4. My part was the dashboards, the classrooms, the assignments and the code editor. It is live as CodeGuru AI.</p>
+            <p class="stack">Next.js, TypeScript, Supabase, Gemini, RabbitMQ</p>
+            <p class="go"><a href="https://bugteasers.vercel.app">open it</a> <a href="https://github.com/KingShivamX/bugteasers">read the code</a></p>
+          </div>
+        </details>
+        <details name="works">
+          <summary><span class="name">DataFlowAI</span><span class="what">watch four ml models learn</span></summary>
+          <div class="case">
+            <p>Click to drop points, then watch linear regression, logistic regression, k nearest neighbours and k means work on them step by step: the line fitting, the boundary moving, the centroids settling. The metrics update as it trains, in the browser.</p>
+            <p class="stack">React, TensorFlow.js, Chart.js</p>
+            <p class="go"><a href="https://dataflowai.shivam.app/">open it</a> <a href="https://github.com/KingShivamX/DataFlowAI">read the code</a></p>
+          </div>
+        </details>
+      </div>
+
+      <dl class="roll">
+        <div><dt>music</dt><dd>played live by your browser<span>84 bpm, c minor. no audio files.</span><button type="button" class="text" id="listen">play it</button></dd></div>
+        <div><dt>lights</dt><dd>friends</dd></div>
+      </dl>
+
+      <form class="submit" id="submit" novalidate>
+        <label for="message">your turn.</label>
+        <textarea id="message" name="message" rows="4" placeholder="write to me" aria-describedby="verdict"></textarea>
+        <div class="row">
+          <button type="submit">submit</button>
+          <p id="verdict" role="status">opens your mail app.<span class="keys"> ctrl + enter works too.</span></p>
+        </div>
+      </form>
+
+      <section class="links" aria-labelledby="links-title">
+        <h3 id="links-title">links</h3>
+        <a class="resume" href="/resume">resume</a>
+        <ul>
+          <li><a href="https://github.com/KingShivamX" rel="me"><span class="name">github</span><span class="what">KingShivamX</span></a></li>
+          <li><a href="https://www.linkedin.com/in/shivamhippalgave/" rel="me"><span class="name">linkedin</span><span class="what">shivamhippalgave</span></a></li>
+          <li><a href="https://www.instagram.com/sivazx/" rel="me"><span class="name">instagram</span><span class="what">sivazx</span></a></li>
+          <li><a href="https://x.com/KingShivamX" rel="me"><span class="name">x / twitter</span><span class="what">KingShivamX</span></a></li>
+          <li><a href="https://www.youtube.com/@KingShivamX" rel="me"><span class="name">youtube</span><span class="what">KingShivamX</span></a></li>
+          <li><a href="https://codeforces.com/profile/kingshivam" rel="me"><span class="name">codeforces</span><span class="what">kingshivam</span></a></li>
+          <li><a href="https://leetcode.com/u/shivamhippalgave/" rel="me"><span class="name">leetcode</span><span class="what">shivamhippalgave</span></a></li>
+          <li><a href="https://www.codechef.com/users/kingshivam" rel="me"><span class="name">codechef</span><span class="what">kingshivam</span></a></li>
+          <li><a href="https://atcoder.jp/users/kingshivam" rel="me"><span class="name">atcoder</span><span class="what">kingshivam</span></a></li>
+          <li><a href="mailto:shivamhippalgave@gmail.com"><span class="name">email</span><span class="what">shivamhippalgave@gmail.com</span></a></li>
+        </ul>
+      </section>
+
+      <footer><a href="#title">run again</a></footer>
+    </section>
+  </main>
+
+  <output class="tag" id="tag" hidden></output>
+  <noscript><p class="noscript">The film needs JavaScript. The story is all here in text.</p></noscript>
+  <script type="module" src="/src/main.ts"></script>
+</body>
 </html>
